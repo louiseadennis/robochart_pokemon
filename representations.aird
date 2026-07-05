@@ -1,0 +1,917 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:robochart="http://www.robocalc.circus/RoboChart" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_ltTigHfGEfGyguwEveeE1A" selectedViews="_rx1QwHfGEfGyguwEveeE1A" version="14.5.1.202106111100">
+    <semanticResources>profalcc_model.rct</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_rx1QwHfGEfGyguwEveeE1A">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_rysMYHfGEfGyguwEveeE1A" name="profalcc_model" repPath="#_rylesHfGEfGyguwEveeE1A" changeId="fe0343e4-213a-400c-a8c1-f9900f9f9356">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']"/>
+        <target xmi:type="robochart:RCPackage" href="profalcc_model.rct#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_rylesHfGEfGyguwEveeE1A">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_ry2kcHfGEfGyguwEveeE1A" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_ry2kcXfGEfGyguwEveeE1A" type="Sirius" element="_rylesHfGEfGyguwEveeE1A" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_rzlkQHfGEfGyguwEveeE1A" type="2003" element="_rzZXAHfGEfGyguwEveeE1A">
+          <children xmi:type="notation:Node" xmi:id="_rzrq4HfGEfGyguwEveeE1A" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_rzsR8HfGEfGyguwEveeE1A" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_rzsR8XfGEfGyguwEveeE1A"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_rzsR8nfGEfGyguwEveeE1A"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_rzlkQXfGEfGyguwEveeE1A" fontName=".AppleSystemUIFont" fontHeight="10" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rzlkQnfGEfGyguwEveeE1A"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_yXxC8HfGEfGyguwEveeE1A" type="2003" element="_yXt_oHfGEfGyguwEveeE1A">
+          <children xmi:type="notation:Node" xmi:id="_yXxC83fGEfGyguwEveeE1A" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_yXxC9HfGEfGyguwEveeE1A" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_9npP8HhvEfG8NqyDblwPvw" type="3010" element="_9nmzsXhvEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_9npP8XhvEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_9npP8nhvEfG8NqyDblwPvw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_CC0awnhwEfG8NqyDblwPvw" type="3010" element="_CCzzs3hwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_CC0aw3hwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_CC0axHhwEfG8NqyDblwPvw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_sa5lMHhxEfG8NqyDblwPvw" type="3010" element="_sa0stnhxEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_sa5lMXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_sa5lMnhxEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_yXxC9XfGEfGyguwEveeE1A"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_yXxC9nfGEfGyguwEveeE1A"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_yXxC8XfGEfGyguwEveeE1A" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yXxC8nfGEfGyguwEveeE1A" x="264" y="24" width="243" height="131"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FJPZIHhwEfG8NqyDblwPvw" type="2003" element="_FJJ5kHhwEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_FJR1YHhwEfG8NqyDblwPvw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FJR1YXhwEfG8NqyDblwPvw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_KSpi8HhwEfG8NqyDblwPvw" type="3010" element="_KSoU0nhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_KSpi8XhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_KSpi8nhwEfG8NqyDblwPvw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Libv0HhwEfG8NqyDblwPvw" type="3010" element="_LibIw3hwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Libv0XhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Libv0nhwEfG8NqyDblwPvw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BuSN0HhzEfG8NqyDblwPvw" type="3010" element="_BuOjeXhzEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_BuSN0XhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BuSN0nhzEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FJR1YnhwEfG8NqyDblwPvw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FJR1Y3hwEfG8NqyDblwPvw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FJPZIXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FJPZInhwEfG8NqyDblwPvw" x="520" y="24" width="283" height="131"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_P5yKkHhwEfG8NqyDblwPvw" type="2003" element="_P5oZkHhwEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_fSCG8HhwEfG8NqyDblwPvw" type="3012" element="_fR7ZSnhwEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_fSDVEHhwEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fSDVEXhwEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_fVfDkHhwEfG8NqyDblwPvw" type="3005" element="_fSARwHhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_fVfDkXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fVfDknhwEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_fSCG8XhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fSCG8nhwEfG8NqyDblwPvw" x="389" y="54" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_fVZkAHhwEfG8NqyDblwPvw" type="3012" element="_fSA40XhwEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_fVZkA3hwEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fVZkBHhwEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_fVfDk3hwEfG8NqyDblwPvw" type="3005" element="_fSA40nhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_fVfDlHhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fVfDlXhwEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_fVZkAXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fVZkAnhwEfG8NqyDblwPvw" x="389" y="85" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BuSN03hzEfG8NqyDblwPvw" type="3012" element="_BuOjfXhzEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_BuSN1nhzEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BuSN13hzEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BuUqEHhzEfG8NqyDblwPvw" type="3005" element="_BuPKgHhzEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_BuUqEXhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuUqEnhzEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_BuSN1HhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuSN1XhzEfG8NqyDblwPvw" x="-22" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_P5yKk3hwEfG8NqyDblwPvw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_P5yKlHhwEfG8NqyDblwPvw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_byeP0HhwEfG8NqyDblwPvw" type="3010" element="_bydownhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_byeP0XhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_byeP0nhwEfG8NqyDblwPvw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_fVfDlnhwEfG8NqyDblwPvw" type="3010" element="_fSA41XhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_fVfDl3hwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fVfDmHhwEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_P5yKlXhwEfG8NqyDblwPvw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_P5yKlnhwEfG8NqyDblwPvw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_P5yKkXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_P5yKknhwEfG8NqyDblwPvw" x="64" y="176" width="399" height="179"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_loOM8HhwEfG8NqyDblwPvw" type="2002" element="_ln_jcHhwEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_5SFvgHhwEfG8NqyDblwPvw" type="3012" element="_5R_B2HhwEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_5SFvg3hwEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_5SFvhHhwEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_5SJZ4HhwEfG8NqyDblwPvw" type="3005" element="_5SD6UHhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_5SJZ4XhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5SJZ4nhwEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_5SFvgXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5SFvgnhwEfG8NqyDblwPvw" x="389" y="80" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_5SHksHhwEfG8NqyDblwPvw" type="3012" element="_5SD6UnhwEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_5SHks3hwEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_5SHktHhwEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_5SJZ43hwEfG8NqyDblwPvw" type="3005" element="_5SEhYHhwEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_5SJZ5HhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5SJZ5XhwEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_5SHksXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5SHksnhwEfG8NqyDblwPvw" x="389" y="112" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BuUqE3hzEfG8NqyDblwPvw" type="3012" element="_BuPxpnhzEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_BuUqFnhzEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BuUqF3hzEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BuWfQHhzEfG8NqyDblwPvw" type="3005" element="_BuPxp3hzEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_BuWfQXhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuWfQnhzEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_BuUqFHhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuUqFXhzEfG8NqyDblwPvw" x="-22" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_loOM83hwEfG8NqyDblwPvw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_loOM9HhwEfG8NqyDblwPvw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_loO0AHhwEfG8NqyDblwPvw" type="3008" element="_loMXyHhwEfG8NqyDblwPvw">
+              <children xmi:type="notation:Node" xmi:id="_loO0A3hwEfG8NqyDblwPvw" visible="false" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_loO0BHhwEfG8NqyDblwPvw" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_GEY9UHhxEfG8NqyDblwPvw" type="3007" element="_GCWV-nhxEfG8NqyDblwPvw">
+                  <children xmi:type="notation:Node" xmi:id="_GEY9U3hxEfG8NqyDblwPvw" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_GEY9VHhxEfG8NqyDblwPvw" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_GEY9VXhxEfG8NqyDblwPvw" type="3003" element="_GEXvMHhxEfG8NqyDblwPvw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_GEY9VnhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GEY9V3hxEfG8NqyDblwPvw"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_K06GAHhxEfG8NqyDblwPvw" type="3001" element="_K01NgnhxEfG8NqyDblwPvw">
+                    <children xmi:type="notation:Node" xmi:id="_K06GA3hxEfG8NqyDblwPvw" type="5001">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="_K06GBHhxEfG8NqyDblwPvw" x="31" y="-1"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="_K0_lkHhxEfG8NqyDblwPvw" type="3005" element="_K0434HhxEfG8NqyDblwPvw">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_K0_lkXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K0_lknhxEfG8NqyDblwPvw"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_K06GAXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K06GAnhxEfG8NqyDblwPvw" x="125" y="16" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_K0-XcHhxEfG8NqyDblwPvw" type="3001" element="_K0434nhxEfG8NqyDblwPvw">
+                    <children xmi:type="notation:Node" xmi:id="_K0-Xc3hxEfG8NqyDblwPvw" type="5001">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="_K0-XdHhxEfG8NqyDblwPvw" x="31" y="8"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="_K0_lk3hxEfG8NqyDblwPvw" type="3005" element="_K04343hxEfG8NqyDblwPvw">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_K0_llHhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K0_llXhxEfG8NqyDblwPvw"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_K0-XcXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K0-XcnhxEfG8NqyDblwPvw" x="125" y="48" width="30" height="30"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_BuWfQ3hzEfG8NqyDblwPvw" type="3001" element="_BuQ_snhzEfG8NqyDblwPvw">
+                    <children xmi:type="notation:Node" xmi:id="_BuWfRnhzEfG8NqyDblwPvw" type="5001">
+                      <layoutConstraint xmi:type="notation:Location" xmi:id="_BuWfR3hzEfG8NqyDblwPvw" x="-20" y="-2"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="_BuXtYHhzEfG8NqyDblwPvw" type="3005" element="_BuQ_s3hzEfG8NqyDblwPvw">
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_BuXtYXhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuXtYnhzEfG8NqyDblwPvw"/>
+                    </children>
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_BuWfRHhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuWfRXhzEfG8NqyDblwPvw" x="-22" width="30" height="30"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_GEY9UXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10" italic="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GEY9UnhxEfG8NqyDblwPvw" x="15" y="7" width="133" height="97"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_loO0BXhwEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_loO0BnhwEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:DrawerStyle" xmi:id="_loO0B3hwEfG8NqyDblwPvw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_loO0AXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_loO0AnhwEfG8NqyDblwPvw" y="40" width="395" height="133"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_4JV-wHhwEfG8NqyDblwPvw" type="3009" element="_4JUwpXhwEfG8NqyDblwPvw">
+              <children xmi:type="notation:Node" xmi:id="_4JWl0HhwEfG8NqyDblwPvw" visible="false" type="5004"/>
+              <children xmi:type="notation:Node" xmi:id="_4JWl0XhwEfG8NqyDblwPvw" type="7003">
+                <children xmi:type="notation:Node" xmi:id="_4JWl1XhwEfG8NqyDblwPvw" type="3010" element="_4JUwqXhwEfG8NqyDblwPvw">
+                  <styles xmi:type="notation:FontStyle" xmi:id="_4JWl1nhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_4JWl13hwEfG8NqyDblwPvw"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_5SJZ5nhwEfG8NqyDblwPvw" type="3010" element="_5SEhZXhwEfG8NqyDblwPvw">
+                  <styles xmi:type="notation:FontStyle" xmi:id="_5SJZ53hwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_5SJZ6HhwEfG8NqyDblwPvw"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_4JWl0nhwEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_4JWl03hwEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:DrawerStyle" xmi:id="_4JWl1HhwEfG8NqyDblwPvw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_4JV-wXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="1"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4JV-wnhwEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_loOM9XhwEfG8NqyDblwPvw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_loOM9nhwEfG8NqyDblwPvw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_loOM8XhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_loOM8nhwEfG8NqyDblwPvw" x="64" y="376"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="__d1gEHhwEfG8NqyDblwPvw" type="2002" element="__dgI4HhwEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_K0_llnhxEfG8NqyDblwPvw" type="3012" element="_K0vG43hxEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_K0_lmXhxEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_K0_lmnhxEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_K1Co4HhxEfG8NqyDblwPvw" type="3005" element="_K0zYUHhxEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_K1Co4XhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K1Co4nhxEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_K0_ll3hxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K0_lmHhxEfG8NqyDblwPvw" x="433" y="68" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_K1BawHhxEfG8NqyDblwPvw" type="3012" element="_K0zYUnhxEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_K1Baw3hxEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_K1BaxHhxEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_K1Co43hxEfG8NqyDblwPvw" type="3005" element="_K0zYU3hxEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_K1Co5HhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K1Co5XhxEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_K1BawXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K1BawnhxEfG8NqyDblwPvw" x="433" y="104" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BuXtY3hzEfG8NqyDblwPvw" type="3012" element="_BuPKinhzEfG8NqyDblwPvw">
+            <children xmi:type="notation:Node" xmi:id="_BuXtZnhzEfG8NqyDblwPvw" type="5010">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BuXtZ3hzEfG8NqyDblwPvw" x="31" y="9"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BuY7gHhzEfG8NqyDblwPvw" type="3005" element="_BuPKi3hzEfG8NqyDblwPvw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_BuY7gXhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuY7gnhzEfG8NqyDblwPvw"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_BuXtZHhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BuXtZXhzEfG8NqyDblwPvw" x="-22" width="30" height="30"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__d2HIHhwEfG8NqyDblwPvw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="__d2HIXhwEfG8NqyDblwPvw" type="7001">
+            <children xmi:type="notation:Node" xmi:id="__d2HJHhwEfG8NqyDblwPvw" type="3008" element="__dwnkHhwEfG8NqyDblwPvw">
+              <children xmi:type="notation:Node" xmi:id="__d2HJ3hwEfG8NqyDblwPvw" visible="false" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="__d2HKHhwEfG8NqyDblwPvw" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_ZwKkY3hxEfG8NqyDblwPvw" type="3007" element="_ZvpnAHhxEfG8NqyDblwPvw">
+                  <children xmi:type="notation:Node" xmi:id="_ZwKkZnhxEfG8NqyDblwPvw" visible="false" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_ZwKkZ3hxEfG8NqyDblwPvw" x="25" y="2"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_ZwQD8HhxEfG8NqyDblwPvw" type="3005" element="_ZvpnAXhxEfG8NqyDblwPvw">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_ZwQD8XhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZwQD8nhxEfG8NqyDblwPvw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_ZwKkZHhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="8"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZwKkZXhxEfG8NqyDblwPvw" x="15" y="23" width="24" height="24"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_f1I-kHhxEfG8NqyDblwPvw" type="3008" element="_f0mMAHhxEfG8NqyDblwPvw">
+                  <children xmi:type="notation:Node" xmi:id="_f1I-k3hxEfG8NqyDblwPvw" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="_f1I-lHhxEfG8NqyDblwPvw" type="7002">
+                    <children xmi:type="notation:Node" xmi:id="_f1I-l3hxEfG8NqyDblwPvw" type="3009" element="_f1Abt3hxEfG8NqyDblwPvw">
+                      <children xmi:type="notation:Node" xmi:id="_f1I-mnhxEfG8NqyDblwPvw" visible="false" type="5004"/>
+                      <children xmi:type="notation:Node" xmi:id="_f1I-m3hxEfG8NqyDblwPvw" type="7003">
+                        <children xmi:type="notation:Node" xmi:id="_9LxhYHhxEfG8NqyDblwPvw" type="3010" element="_9LtP-HhxEfG8NqyDblwPvw">
+                          <styles xmi:type="notation:FontStyle" xmi:id="_9LxhYXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                          <layoutConstraint xmi:type="notation:Location" xmi:id="_9LxhYnhxEfG8NqyDblwPvw"/>
+                        </children>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_f1I-nHhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_f1I-nXhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:DrawerStyle" xmi:id="_f1I-nnhxEfG8NqyDblwPvw"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_f1I-mHhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_f1I-mXhxEfG8NqyDblwPvw" width="99"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="_f1I-n3hxEfG8NqyDblwPvw" type="3008" element="_f1Abu3hxEfG8NqyDblwPvw">
+                      <children xmi:type="notation:Node" xmi:id="_f1I-onhxEfG8NqyDblwPvw" visible="false" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="_f1I-o3hxEfG8NqyDblwPvw" type="7002">
+                        <styles xmi:type="notation:SortingStyle" xmi:id="_f1I-pHhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="_f1I-pXhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:DrawerStyle" xmi:id="_f1I-pnhxEfG8NqyDblwPvw"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="_f1I-oHhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="1"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_f1I-oXhxEfG8NqyDblwPvw" y="40" width="99"/>
+                    </children>
+                    <styles xmi:type="notation:SortingStyle" xmi:id="_f1I-lXhxEfG8NqyDblwPvw"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="_f1I-lnhxEfG8NqyDblwPvw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_f1I-kXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_f1I-knhxEfG8NqyDblwPvw" x="59" y="11"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__5wxoHhxEfG8NqyDblwPvw" type="3008" element="__5oOwHhxEfG8NqyDblwPvw">
+                  <children xmi:type="notation:Node" xmi:id="__5wxo3hxEfG8NqyDblwPvw" type="5005"/>
+                  <children xmi:type="notation:Node" xmi:id="__5wxpHhxEfG8NqyDblwPvw" type="7002">
+                    <children xmi:type="notation:Node" xmi:id="__5wxp3hxEfG8NqyDblwPvw" type="3009" element="__5sgNXhxEfG8NqyDblwPvw">
+                      <children xmi:type="notation:Node" xmi:id="__5wxqnhxEfG8NqyDblwPvw" visible="false" type="5004"/>
+                      <children xmi:type="notation:Node" xmi:id="__5wxq3hxEfG8NqyDblwPvw" type="7003">
+                        <children xmi:type="notation:Node" xmi:id="_99igEHhyEfG8NqyDblwPvw" type="3010" element="_99grAnhyEfG8NqyDblwPvw">
+                          <styles xmi:type="notation:FontStyle" xmi:id="_99igEXhyEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                          <layoutConstraint xmi:type="notation:Location" xmi:id="_99igEnhyEfG8NqyDblwPvw"/>
+                        </children>
+                        <styles xmi:type="notation:SortingStyle" xmi:id="__5wxrHhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="__5wxrXhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:DrawerStyle" xmi:id="__5wxrnhxEfG8NqyDblwPvw"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__5wxqHhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5wxqXhxEfG8NqyDblwPvw" width="139"/>
+                    </children>
+                    <children xmi:type="notation:Node" xmi:id="__5wxr3hxEfG8NqyDblwPvw" type="3008" element="__5sgOXhxEfG8NqyDblwPvw">
+                      <children xmi:type="notation:Node" xmi:id="__5wxsnhxEfG8NqyDblwPvw" visible="false" type="5005"/>
+                      <children xmi:type="notation:Node" xmi:id="__5wxs3hxEfG8NqyDblwPvw" type="7002">
+                        <styles xmi:type="notation:SortingStyle" xmi:id="__5wxtHhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:FilteringStyle" xmi:id="__5wxtXhxEfG8NqyDblwPvw"/>
+                        <styles xmi:type="notation:DrawerStyle" xmi:id="__5wxtnhxEfG8NqyDblwPvw"/>
+                      </children>
+                      <styles xmi:type="notation:ShapeStyle" xmi:id="__5wxsHhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="1"/>
+                      <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5wxsXhxEfG8NqyDblwPvw" y="40" width="139"/>
+                    </children>
+                    <styles xmi:type="notation:SortingStyle" xmi:id="__5wxpXhxEfG8NqyDblwPvw"/>
+                    <styles xmi:type="notation:FilteringStyle" xmi:id="__5wxpnhxEfG8NqyDblwPvw"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__5wxoXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__5wxonhxEfG8NqyDblwPvw" x="287" y="11"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="__d2HKXhwEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="__d2HKnhwEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:DrawerStyle" xmi:id="__d2HK3hwEfG8NqyDblwPvw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__d2HJXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="1"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__d2HJnhwEfG8NqyDblwPvw" y="40" width="439" height="137"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JnbmQHhxEfG8NqyDblwPvw" type="3009" element="_JnYi-HhxEfG8NqyDblwPvw">
+              <children xmi:type="notation:Node" xmi:id="_JnbmQ3hxEfG8NqyDblwPvw" visible="false" type="5004"/>
+              <children xmi:type="notation:Node" xmi:id="_JnbmRHhxEfG8NqyDblwPvw" type="7003">
+                <children xmi:type="notation:Node" xmi:id="_JnbmSHhxEfG8NqyDblwPvw" type="3010" element="_JnZKAXhxEfG8NqyDblwPvw">
+                  <styles xmi:type="notation:FontStyle" xmi:id="_JnbmSXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_JnbmSnhxEfG8NqyDblwPvw"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_K1Co5nhxEfG8NqyDblwPvw" type="3010" element="_K0z_YXhxEfG8NqyDblwPvw">
+                  <styles xmi:type="notation:FontStyle" xmi:id="_K1Co53hxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_K1Co6HhxEfG8NqyDblwPvw"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_3M-yQHhyEfG8NqyDblwPvw" type="3010" element="_3M7u_3hyEfG8NqyDblwPvw">
+                  <styles xmi:type="notation:FontStyle" xmi:id="_3M-yQXhyEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_3M-yQnhyEfG8NqyDblwPvw"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_JnbmRXhxEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_JnbmRnhxEfG8NqyDblwPvw"/>
+                <styles xmi:type="notation:DrawerStyle" xmi:id="_JnbmR3hxEfG8NqyDblwPvw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_JnbmQXhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="1"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JnbmQnhxEfG8NqyDblwPvw" width="439"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="__d2HInhwEfG8NqyDblwPvw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="__d2HI3hwEfG8NqyDblwPvw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="__d1gEXhwEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="__d1gEnhwEfG8NqyDblwPvw" x="636" y="192"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_ry2kcnfGEfGyguwEveeE1A"/>
+        <edges xmi:type="notation:Edge" xmi:id="_VmVoQHhxEfG8NqyDblwPvw" type="4001" element="_Vl6KcHhxEfG8NqyDblwPvw" source="_5SFvgHhwEfG8NqyDblwPvw" target="_K06GAHhxEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_VmVoRHhxEfG8NqyDblwPvw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VmVoRXhxEfG8NqyDblwPvw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_VmVoRnhxEfG8NqyDblwPvw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VmVoR3hxEfG8NqyDblwPvw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_VmVoSHhxEfG8NqyDblwPvw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VmVoSXhxEfG8NqyDblwPvw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_VmVoQXhxEfG8NqyDblwPvw" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_VmVoQnhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10" italic="true"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VmVoQ3hxEfG8NqyDblwPvw" points="[0, 0, 214, 0]$[-214, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VmWPUHhxEfG8NqyDblwPvw" id="(0.0,0.8)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VmWPUXhxEfG8NqyDblwPvw" id="(1.0,0.26666666666666666)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_z9RKcHhxEfG8NqyDblwPvw" type="4001" element="_z826wHhxEfG8NqyDblwPvw" source="_ZwKkY3hxEfG8NqyDblwPvw" target="_f1I-kHhxEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_z9RKdHhxEfG8NqyDblwPvw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_z9RKdXhxEfG8NqyDblwPvw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_z9RxgHhxEfG8NqyDblwPvw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_z9RxgXhxEfG8NqyDblwPvw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_z9RxgnhxEfG8NqyDblwPvw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_z9Rxg3hxEfG8NqyDblwPvw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_z9RKcXhxEfG8NqyDblwPvw" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_z9RKcnhxEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_z9RKc3hxEfG8NqyDblwPvw" points="[0, 0, -20, 0]$[20, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_z9RxhHhxEfG8NqyDblwPvw" id="(1.0,0.5833333333333334)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_z9RxhXhxEfG8NqyDblwPvw" id="(0.0,0.2826086956521739)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Do2SgHhyEfG8NqyDblwPvw" type="4001" element="_Dod4AHhyEfG8NqyDblwPvw" source="_f1I-kHhxEfG8NqyDblwPvw" target="__5wxoHhxEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_Do25kHhyEfG8NqyDblwPvw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Do25kXhyEfG8NqyDblwPvw" x="-30" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Do25knhyEfG8NqyDblwPvw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Do25k3hyEfG8NqyDblwPvw" x="-7" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Do25lHhyEfG8NqyDblwPvw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Do25lXhyEfG8NqyDblwPvw" x="-41" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Do2SgXhyEfG8NqyDblwPvw" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Do2SgnhyEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Do2Sg3hyEfG8NqyDblwPvw" points="[0, 0, -127, 9]$[39, 0, -88, 9]$[39, -9, -88, 0]$[127, -9, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Do25lnhyEfG8NqyDblwPvw" id="(1.0,0.4230769230769231)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Do25l3hyEfG8NqyDblwPvw" id="(0.0,0.33653846153846156)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Ce-q8HhzEfG8NqyDblwPvw" type="4001" element="_Ce0S6HhzEfG8NqyDblwPvw" source="__5wxoHhxEfG8NqyDblwPvw" target="_f1I-kHhxEfG8NqyDblwPvw">
+          <children xmi:type="notation:Node" xmi:id="_Ce-q9HhzEfG8NqyDblwPvw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ce-q9XhzEfG8NqyDblwPvw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Ce-q9nhzEfG8NqyDblwPvw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ce-q93hzEfG8NqyDblwPvw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Ce-q-HhzEfG8NqyDblwPvw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ce-q-XhzEfG8NqyDblwPvw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Ce-q8XhzEfG8NqyDblwPvw" routing="Rectilinear"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Ce-q8nhzEfG8NqyDblwPvw" fontName=".AppleSystemUIFont" fontHeight="10"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Ce-q83hzEfG8NqyDblwPvw" points="[0, 0, 228, 0]$[-228, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Ce-q-nhzEfG8NqyDblwPvw" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Ce-q-3hzEfG8NqyDblwPvw" id="(0.5,0.5)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_rze2kHfGEfGyguwEveeE1A" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_rzfdoHfGEfGyguwEveeE1A"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_rzZXAHfGEfGyguwEveeE1A" name="imports" width="20" height="10">
+      <target xmi:type="robochart:RCPackage" href="profalcc_model.rct#/"/>
+      <semanticElements xmi:type="robochart:RCPackage" href="profalcc_model.rct#/"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_rzcaUHfGEfGyguwEveeE1A" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ImportsID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ImportsID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_yXt_oHfGEfGyguwEveeE1A" name="MovementI">
+      <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+      <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_yXt_oXfGEfGyguwEveeE1A" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_9nmzsXhvEfG8NqyDblwPvw" name="catch(pokemon: nat)">
+        <target xmi:type="robochart:OperationSig" href="profalcc_model.rct#//@interfaces.0/@operations.0"/>
+        <semanticElements xmi:type="robochart:OperationSig" href="profalcc_model.rct#//@interfaces.0/@operations.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_9nnawHhvEfG8NqyDblwPvw" labelSize="9" iconPath="/circus.robocalc.robochart.graphical/icons/operation.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='OperationID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='OperationID']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_CCzzs3hwEfG8NqyDblwPvw" name="spin(pokestop: nat)">
+        <target xmi:type="robochart:OperationSig" href="profalcc_model.rct#//@interfaces.0/@operations.1"/>
+        <semanticElements xmi:type="robochart:OperationSig" href="profalcc_model.rct#//@interfaces.0/@operations.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_CCzztHhwEfG8NqyDblwPvw" labelSize="9" iconPath="/circus.robocalc.robochart.graphical/icons/operation.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='OperationID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='OperationID']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_sa0stnhxEfG8NqyDblwPvw" name="walking(speed: nat)">
+        <target xmi:type="robochart:OperationSig" href="profalcc_model.rct#//@interfaces.0/@operations.2"/>
+        <semanticElements xmi:type="robochart:OperationSig" href="profalcc_model.rct#//@interfaces.0/@operations.2"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_sa0st3hxEfG8NqyDblwPvw" labelSize="9" iconPath="/circus.robocalc.robochart.graphical/icons/operation.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='OperationID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='OperationID']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FJJ5kHhwEfG8NqyDblwPvw" name="SensorsI">
+      <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+      <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FJJ5kXhwEfG8NqyDblwPvw" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_KSoU0nhwEfG8NqyDblwPvw" name="pokestop: nat">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_KSoU03hwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/flash.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='EventID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='EventID']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_LibIw3hwEfG8NqyDblwPvw" name="pokemon: nat">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_LibIxHhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/flash.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='EventID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='EventID']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_BuOjeXhzEfG8NqyDblwPvw" name="receive_prizes">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_BuOjenhzEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/flash.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='EventID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='EventID']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_P5oZkHhwEfG8NqyDblwPvw" name="PPlayer" width="10">
+      <target xmi:type="robochart:RoboticPlatformDef" href="profalcc_model.rct#//@robots.0"/>
+      <semanticElements xmi:type="robochart:RoboticPlatformDef" href="profalcc_model.rct#//@robots.0"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_fR7ZSnhwEfG8NqyDblwPvw" name="pokestop: nat" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_fSARwHhwEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_fSA40XhwEfG8NqyDblwPvw" name="pokemon: nat" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_fSA40nhwEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BuOjfXhzEfG8NqyDblwPvw" name="receive_prizes" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BuPKgHhzEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_P5oZkXhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/robot.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_bydownhwEfG8NqyDblwPvw" name="MovementI">
+        <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+        <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_bydow3hwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/provided.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='ProvidedID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='ProvidedID']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_fSA41XhwEfG8NqyDblwPvw" name="SensorsI">
+        <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+        <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_fSA41nhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/used.png" labelAlignment="LEFT" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='UsedID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='UsedID']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_ln_jcHhwEfG8NqyDblwPvw" name="Player" childrenPresentation="VerticalStack">
+      <target xmi:type="robochart:ControllerDef" href="profalcc_model.rct#//@controllers.0"/>
+      <semanticElements xmi:type="robochart:ControllerDef" href="profalcc_model.rct#//@controllers.0"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_5R_B2HhwEfG8NqyDblwPvw" name="pokestop: nat" outgoingEdges="_Vl6KcHhxEfG8NqyDblwPvw" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_5SD6UHhwEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_5SD6UnhwEfG8NqyDblwPvw" name="pokemon: nat" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_5SEhYHhwEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BuPxpnhzEfG8NqyDblwPvw" name="receive_prizes" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BuPxp3hzEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_loAKgHhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/network-diagram.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ControllerDefID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ControllerDefID']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_loMXyHhwEfG8NqyDblwPvw" name="Player" height="10">
+        <target xmi:type="robochart:ControllerDef" href="profalcc_model.rct#//@controllers.0"/>
+        <semanticElements xmi:type="robochart:ControllerDef" href="profalcc_model.rct#//@controllers.0"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_loNl4HhwEfG8NqyDblwPvw"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_loMXyXhwEfG8NqyDblwPvw" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='MachinesID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='MachinesID']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_GCWV-nhxEfG8NqyDblwPvw" name="ref stm_ref0 = SpinPokestop&#xA;" width="10" height="5" resizeKind="NSEW">
+          <target xmi:type="robochart:StateMachineRef" href="profalcc_model.rct#//@controllers.0/@machines.0"/>
+          <semanticElements xmi:type="robochart:StateMachineRef" href="profalcc_model.rct#//@controllers.0/@machines.0"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_K01NgnhxEfG8NqyDblwPvw" name="pokestop: nat" incomingEdges="_Vl6KcHhxEfG8NqyDblwPvw" width="3" height="3">
+            <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+            <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_K0434HhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_K0434nhxEfG8NqyDblwPvw" name="pokemon: nat" width="3" height="3">
+            <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+            <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+            <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+            <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+            <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_K04343hxEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BuQ_snhzEfG8NqyDblwPvw" name="receive_prizes" width="3" height="3">
+            <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+            <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+            <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BuQ_s3hzEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+              <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+          </ownedBorderedNodes>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:Square" uid="_GEXvMHhxEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/ref_stm.png" borderSize="1" borderSizeComputationExpression="1" borderLineStyle="dash" labelPosition="node" width="10" height="5" color="209,209,209">
+            <labelFormat>italic</labelFormat>
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='StateMachineRefID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='StateMachineRefID']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_4JUwpXhwEfG8NqyDblwPvw">
+        <target xmi:type="robochart:ControllerDef" href="profalcc_model.rct#//@controllers.0"/>
+        <semanticElements xmi:type="robochart:ControllerDef" href="profalcc_model.rct#//@controllers.0"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_4JUwqHhwEfG8NqyDblwPvw"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_4JUwpnhwEfG8NqyDblwPvw" labelSize="1" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ContextID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ContextID']"/>
+        <ownedElements xmi:type="diagram:DNodeListElement" uid="_4JUwqXhwEfG8NqyDblwPvw" name="MovementI">
+          <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+          <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_4JUwqnhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/required.png" labelAlignment="LEFT">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='RequiredID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='RequiredID']"/>
+        </ownedElements>
+        <ownedElements xmi:type="diagram:DNodeListElement" uid="_5SEhZXhwEfG8NqyDblwPvw" name="SensorsI">
+          <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+          <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_5SEhZnhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/used.png" labelAlignment="LEFT" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='UsedID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='UsedID']"/>
+        </ownedElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__dgI4HhwEfG8NqyDblwPvw" name="SpinPokestop" childrenPresentation="VerticalStack">
+      <target xmi:type="robochart:StateMachineDef" href="profalcc_model.rct#//@machines.0"/>
+      <semanticElements xmi:type="robochart:StateMachineDef" href="profalcc_model.rct#//@machines.0"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_K0vG43hxEfG8NqyDblwPvw" name="pokestop: nat" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_K0zYUHhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_K0zYUnhxEfG8NqyDblwPvw" name="pokemon: nat" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_K0zYU3hxEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BuPKinhzEfG8NqyDblwPvw" name="receive_prizes" width="3" height="3">
+        <target xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <semanticElements xmi:type="robochart:Event" href="profalcc_model.rct#//@interfaces.1/@events.2"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BuPKi3hzEfG8NqyDblwPvw" labelSize="10" showIcon="false" workspacePath="/circus.robocalc.robochart.graphical/icons/event.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@nodeMappings[name='BorderedEventID']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__dgI4XhwEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/relation-diagram.png" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='StateMachineID']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='StateMachineID']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__dwnkHhwEfG8NqyDblwPvw">
+        <target xmi:type="robochart:StateMachineDef" href="profalcc_model.rct#//@machines.0"/>
+        <semanticElements xmi:type="robochart:StateMachineDef" href="profalcc_model.rct#//@machines.0"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="__dwnk3hwEfG8NqyDblwPvw"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__dwnkXhwEfG8NqyDblwPvw" labelSize="1" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_ZvpnAHhxEfG8NqyDblwPvw" name="i0" outgoingEdges="_z826wHhxEfG8NqyDblwPvw" width="-1" height="-1">
+          <target xmi:type="robochart:Initial" href="profalcc_model.rct#//@machines.0/@nodes.0"/>
+          <semanticElements xmi:type="robochart:Initial" href="profalcc_model.rct#//@machines.0/@nodes.0"/>
+          <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_ZvqOEHhxEfG8NqyDblwPvw"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ZvpnAXhxEfG8NqyDblwPvw" showIcon="false" hideLabelByDefault="true" workspacePath="/circus.robocalc.robochart.graphical/icons/initial24.png">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@subNodeMappings[name='InitialID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@subNodeMappings[name='InitialID']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_f0mMAHhxEfG8NqyDblwPvw" name="Moving" outgoingEdges="_Dod4AHhyEfG8NqyDblwPvw" incomingEdges="_z826wHhxEfG8NqyDblwPvw _Ce0S6HhzEfG8NqyDblwPvw" childrenPresentation="VerticalStack">
+          <target xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.1"/>
+          <semanticElements xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.1"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_f0mzEHhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@subContainerMappings[name='StateID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@subContainerMappings[name='StateID']"/>
+          <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_f1Abt3hxEfG8NqyDblwPvw" name="Moving">
+            <target xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.1"/>
+            <semanticElements xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.1"/>
+            <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_f1AbunhxEfG8NqyDblwPvw"/>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_f1AbuHhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']"/>
+            <ownedElements xmi:type="diagram:DNodeListElement" uid="_9LtP-HhxEfG8NqyDblwPvw" name="entry walking(1)">
+              <target xmi:type="robochart:EntryAction" href="profalcc_model.rct#//@machines.0/@nodes.1/@actions.0"/>
+              <semanticElements xmi:type="robochart:EntryAction" href="profalcc_model.rct#//@machines.0/@nodes.1/@actions.0"/>
+              <ownedStyle xmi:type="diagram:Square" uid="_9Lt3AHhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" labelAlignment="LEFT" labelPosition="node" color="255,255,255">
+                <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']/@subNodeMappings[name='ActionID']/@style"/>
+              </ownedStyle>
+              <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']/@subNodeMappings[name='ActionID']"/>
+            </ownedElements>
+          </ownedDiagramElements>
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_f1Abu3hxEfG8NqyDblwPvw">
+            <target xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.1"/>
+            <semanticElements xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.1"/>
+            <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_f1AbvnhxEfG8NqyDblwPvw"/>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_f1AbvHhxEfG8NqyDblwPvw" labelSize="1" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']"/>
+          </ownedDiagramElements>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__5oOwHhxEfG8NqyDblwPvw" name="Spin" outgoingEdges="_Ce0S6HhzEfG8NqyDblwPvw" incomingEdges="_Dod4AHhyEfG8NqyDblwPvw" childrenPresentation="VerticalStack">
+          <target xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.2"/>
+          <semanticElements xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.2"/>
+          <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+          <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+          <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+          <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__5oOwXhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+            <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@subContainerMappings[name='StateID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@subContainerMappings[name='StateID']"/>
+          <ownedDiagramElements xmi:type="diagram:DNodeList" uid="__5sgNXhxEfG8NqyDblwPvw" name="Spin">
+            <target xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.2"/>
+            <semanticElements xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.2"/>
+            <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="__5sgOHhxEfG8NqyDblwPvw"/>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__5sgNnhxEfG8NqyDblwPvw" labelSize="10" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']"/>
+            <ownedElements xmi:type="diagram:DNodeListElement" uid="_99grAnhyEfG8NqyDblwPvw" name="entry spin(Pokestop)">
+              <target xmi:type="robochart:EntryAction" href="profalcc_model.rct#//@machines.0/@nodes.2/@actions.0"/>
+              <semanticElements xmi:type="robochart:EntryAction" href="profalcc_model.rct#//@machines.0/@nodes.2/@actions.0"/>
+              <ownedStyle xmi:type="diagram:Square" uid="_99grA3hyEfG8NqyDblwPvw" labelSize="10" showIcon="false" labelAlignment="LEFT" labelPosition="node" color="255,255,255">
+                <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']/@subNodeMappings[name='ActionID']/@style"/>
+              </ownedStyle>
+              <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ActionsID']/@subNodeMappings[name='ActionID']"/>
+            </ownedElements>
+          </ownedDiagramElements>
+          <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="__5sgOXhxEfG8NqyDblwPvw">
+            <target xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.2"/>
+            <semanticElements xmi:type="robochart:State" href="profalcc_model.rct#//@machines.0/@nodes.2"/>
+            <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="__5tHQXhxEfG8NqyDblwPvw"/>
+            <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__5sgOnhxEfG8NqyDblwPvw" labelSize="1" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+              <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='NodesID']"/>
+          </ownedDiagramElements>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_JnYi-HhxEfG8NqyDblwPvw">
+        <target xmi:type="robochart:StateMachineDef" href="profalcc_model.rct#//@machines.0"/>
+        <semanticElements xmi:type="robochart:StateMachineDef" href="profalcc_model.rct#//@machines.0"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_JnZKAHhxEfG8NqyDblwPvw"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_JnYi-XhxEfG8NqyDblwPvw" labelSize="1" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="255,255,255">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ContextID']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='ContextID']"/>
+        <ownedElements xmi:type="diagram:DNodeListElement" uid="_JnZKAXhxEfG8NqyDblwPvw" name="MovementI">
+          <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+          <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_JnZKAnhxEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/required.png" labelAlignment="LEFT">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='RequiredID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='RequiredID']"/>
+        </ownedElements>
+        <ownedElements xmi:type="diagram:DNodeListElement" uid="_K0z_YXhxEfG8NqyDblwPvw" name="SensorsI">
+          <target xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+          <semanticElements xmi:type="robochart:Interface" href="profalcc_model.rct#//@interfaces.1"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_K0z_YnhxEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/used.png" labelAlignment="LEFT" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='UsedID']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='RoboticPlatformDefID']/@subNodeMappings[name='UsedID']"/>
+        </ownedElements>
+        <ownedElements xmi:type="diagram:DNodeListElement" uid="_3M7u_3hyEfG8NqyDblwPvw" name="Pokestop: nat">
+          <target xmi:type="robochart:VariableList" href="profalcc_model.rct#//@machines.0/@variableList.0"/>
+          <semanticElements xmi:type="robochart:VariableList" href="profalcc_model.rct#//@machines.0/@variableList.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_3M8WAHhyEfG8NqyDblwPvw" labelSize="10" iconPath="/circus.robocalc.robochart.graphical/icons/variable.png" labelAlignment="LEFT" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='VariableID']/@conditionnalStyles.0/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@containerMappings[name='InterfaceID']/@subNodeMappings[name='VariableID']"/>
+        </ownedElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Vl6KcHhxEfG8NqyDblwPvw" sourceNode="_5R_B2HhwEfG8NqyDblwPvw" targetNode="_K01NgnhxEfG8NqyDblwPvw">
+      <target xmi:type="robochart:Connection" href="profalcc_model.rct#//@controllers.0/@connections.0"/>
+      <semanticElements xmi:type="robochart:Connection" href="profalcc_model.rct#//@controllers.0/@connections.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Vl_C8HhxEfG8NqyDblwPvw" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']/@conditionnalStyles.0/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Vl_C8XhxEfG8NqyDblwPvw" labelSize="10" showIcon="false">
+          <labelFormat>italic</labelFormat>
+        </centerLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='ConnectionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_z826wHhxEfG8NqyDblwPvw" sourceNode="_ZvpnAHhxEfG8NqyDblwPvw" targetNode="_f0mMAHhxEfG8NqyDblwPvw">
+      <target xmi:type="robochart:Transition" href="profalcc_model.rct#//@machines.0/@transitions.0"/>
+      <semanticElements xmi:type="robochart:Transition" href="profalcc_model.rct#//@machines.0/@transitions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_z83h0HhxEfG8NqyDblwPvw" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='TransitionID']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_z83h0XhxEfG8NqyDblwPvw" labelSize="10" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='TransitionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Dod4AHhyEfG8NqyDblwPvw" name="pokestop?Pokestop" sourceNode="_f0mMAHhxEfG8NqyDblwPvw" targetNode="__5oOwHhxEfG8NqyDblwPvw">
+      <target xmi:type="robochart:Transition" href="profalcc_model.rct#//@machines.0/@transitions.1"/>
+      <semanticElements xmi:type="robochart:Transition" href="profalcc_model.rct#//@machines.0/@transitions.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Dod4AXhyEfG8NqyDblwPvw" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='TransitionID']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Dod4AnhyEfG8NqyDblwPvw" labelSize="10" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='TransitionID']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ce0S6HhzEfG8NqyDblwPvw" name="receive_prizes" sourceNode="__5oOwHhxEfG8NqyDblwPvw" targetNode="_f0mMAHhxEfG8NqyDblwPvw">
+      <target xmi:type="robochart:Transition" href="profalcc_model.rct#//@machines.0/@transitions.2"/>
+      <semanticElements xmi:type="robochart:Transition" href="profalcc_model.rct#//@machines.0/@transitions.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ce0S6XhzEfG8NqyDblwPvw" size="2" routingStyle="manhattan">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='TransitionID']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Ce0S6nhzEfG8NqyDblwPvw" labelSize="10" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer/@edgeMappings[name='TransitionID']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_rypJEHfGEfGyguwEveeE1A"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/circus.robocalc.robochart.graphical/description/robochart.odesign#//@ownedViewpoints[name='RoboChartID']/@ownedRepresentations[name='SpecificationID']/@defaultLayer"/>
+    <target xmi:type="robochart:RCPackage" href="profalcc_model.rct#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

@@ -1,0 +1,45 @@
+interface MovementI {
+catch ( pokemon : nat )
+	spin ( pokestop : nat )
+	walking ( speed : nat )
+}
+
+interface SensorsI {
+	event pokestop : nat
+	event pokemon : nat
+	event receive_prizes
+}
+
+robotic platform PPlayer {
+	uses SensorsI provides MovementI }
+
+controller Player {
+	uses SensorsI requires MovementI sref stm_ref0 = SpinPokestop
+	connection Player on pokestop to stm_ref0 on pokestop
+}
+
+stm SpinPokestop {
+	uses SensorsI requires MovementI var Pokestop : nat
+	initial i0
+	state Moving {
+		entry walking ( 1 )
+	}
+	state Spin {
+		entry spin ( Pokestop )
+	}
+	transition t0 {
+		from i0
+		to Moving
+	}
+	transition t1 {
+		from Moving
+		to Spin
+		trigger pokestop ? Pokestop
+	}
+	transition t2 {
+		from Spin
+		to Moving
+		trigger receive_prizes
+	}
+}
+
