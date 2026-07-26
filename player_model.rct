@@ -16,6 +16,7 @@ robotic platform PPlayer {
 controller Player {
 	uses SensorsI requires MovementI sref stm_ref0 = SpinPokestop
 	connection Player on pokestop to stm_ref0 on pokestop
+sref stm_ref1 = CatchPokemon
 }
 
 stm SpinPokestop {
@@ -40,6 +41,26 @@ stm SpinPokestop {
 		from Spin
 		to Moving
 		trigger receive_prizes
+	}
+}
+
+stm CatchPokemon {
+	uses SensorsI requires MovementI var Pokemon : nat
+	initial i0
+	state Moving {
+		entry walking ( 1 )
+	}
+	state ThrowBall {
+		entry catch ( Pokemon )
+	}
+	transition t0 {
+		from Moving
+		to ThrowBall
+		trigger pokemon ? Pokemon
+	}
+	transition t1 {
+		from i0
+		to Moving
 	}
 }
 
